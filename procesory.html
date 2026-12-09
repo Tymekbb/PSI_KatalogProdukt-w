@@ -1,64 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <figure>
-        <img src="img/produkty/procesor.webp" alt="Procesor" width="10%">
-        <figcaption>Procesor INTEL</figcaption>
-    </figure>
-    <figure>
-        <img src="img/produkty/amd.webp" alt="Procesor" width="10%">
-        <figcaption>Procesor AMD RYZEN</figcaption>
-    </figure>
+    <title>Procesory - Sklep Komputerowy</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-    <table border="1" width="1000">
-        <tr>
-            <th>naglowek 1 </th>
-            <th>naglowek 2 </th>
-            <th>naglowek 3 </th>
-        </tr>
-        <tr>
-            <td colspan="2"> komórka 1,komórka 1,komórka 1</td>
-            <td rowspan="2"> komórka 2</td>
-        </tr>
-        <tr>
-            <td>komórka 1</td>
-            <td>komórka 2</td>
-        </tr>
 
-        
+    <div class="kontener">
+        <header class="naglowek-strony">
+            <h1>Sklep Komputerowy</h1>
+            <nav class="menu-glowne">
+                <ul>
+                    <li><a href="index.html">Strona główna</a></li>
+                    <li><a href="Procesory.html">Procesory</a></li>
+                    <li><a href="Pamieci-RAM.html">Pamięci RAM</a></li>
+                    <li><a href="Dyski-SSD.html">Dyski SSD</a></li>
+                    <li><a href="Dyski-HDD.html">Dyski HDD</a></li>
+                    <li><input type="text" placeholder="Szukaj..."></li>
+                </ul>
+            </nav>
+        </header>
 
-        
-     
+        <main class="tresc-glowna">
+            <h2>Procesory</h2>
+            <p>Wybierz procesor dopasowany do swojego komputera.</p>
 
+            <div class="karty-produktow">
+                <div class="karta">
+                    <figure>
+                        <img src="img/produkty/procesor.webp" alt="Procesor Intel Core i7">
+                        <figcaption>Intel Core i7 (24 rdzenie)</figcaption>
+                    </figure>
+                    <p class="cena">1699 zł</p>
+                    <button class="przycisk">Kup teraz</button>
+                </div>
+            </div>
+        </main>
 
+        <footer class="stopka">
+            <div>
+                <p>&copy; 2026 Sklep Komputerowy</p>
+            </div>
+            <div>
+                <p>Wszelkie prawa zastrzeżone</p>
+            </div>
+        </footer>
+    </div>
 
-
-
-        
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    </table>
-   <a href="index.html">Strona główna</a> 
 </body>
-    
+
 </html>
