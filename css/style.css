@@ -1,3 +1,4 @@
+
 :root {
     --kolor-glowny: #1E0EDE;
     --kolor-akcent: #07ec07;
@@ -141,6 +142,18 @@ img {
     gap: var(--odstep-maly);
 }
 
+@media (max-width: 900px) {
+    .karty-produktow {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .karty-produktow {
+        grid-template-columns: 1fr;
+    }
+}
+
 .karta:hover {
     box-shadow: 4px 4px 12px var(--kolor-cienia-karty);
 }
@@ -191,4 +204,35 @@ figure {
 .przycisk:focus {
     background-color: var(--kolor-ciemny);
     color: var(--kolor-jasny);
+}
+
+@media (min-width: 768px) {
+    header.naglowek-strony {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .menu-glowne ul {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .menu-glowne ul li a {
+        display: block;
+        min-height: 30px;
+        line-height: 30px;
+        padding: 0 var(--odstep-maly);
+        background-color: var(--kolor-jasny);
+        border: 1px solid var(--kolor-obramowania);
+        border-radius: 4px;
+        text-align: center;
+        margin-bottom: 4px;
+    }
+
+    .menu-glowne ul li a:hover,
+    .menu-glowne ul li a:focus {
+        background-color: var(--kolor-glowny);
+        color: var(--kolor-jasny);
+        text-decoration: none;
+    }
 }
