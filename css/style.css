@@ -206,13 +206,14 @@ figure {
     color: var(--kolor-jasny);
 }
 
-@media (min-width: 768px) {
+@media (max-width: 600px) {
     header.naglowek-strony {
         flex-direction: row;
         align-items: flex-start;
     }
 
     .menu-glowne ul {
+        display: flex;
         flex-direction: column;
         align-items: stretch;
     }
@@ -221,18 +222,8 @@ figure {
         display: block;
         min-height: 30px;
         line-height: 30px;
-        padding: 0 var(--odstep-maly);
-        background-color: var(--kolor-jasny);
-        border: 1px solid var(--kolor-obramowania);
-        border-radius: 4px;
         text-align: center;
-        margin-bottom: 4px;
-    }
-
-    .menu-glowne ul li a:hover,
-    .menu-glowne ul li a:focus {
-        background-color: var(--kolor-glowny);
-        color: var(--kolor-jasny);
-        text-decoration: none;
+        border: 1px solid var(--kolor-obramowania);
+        padding: 0 8px;
     }
 }
